@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100mm" height="63.39mm" viewBox="0 0 489 310" role="img" aria-labelledby="title description">
+  <title id="title">Varsity IIT lettering</title>
+  <desc id="description">Square-serif IIT lettering redrawn from the jacket draft, with independently editable fill and outline. At 100 mm wide, the outline is about 2 mm thick.</desc>
+  <g id="varsity-iit" fill="#000000" stroke="#000000" stroke-width="10" stroke-linejoin="miter">
+    <path id="first-i" d="M 5,5 H 105 V 55 H 85 V 255 H 105 V 305 H 5 V 255 H 25 V 55 H 5 Z"/>
+    <path id="second-i" d="M 139,5 H 239 V 55 H 219 V 255 H 239 V 305 H 139 V 255 H 159 V 55 H 139 Z"/>
+    <path id="t" d="M 273,5 H 484 V 93 H 433 V 55 H 409 V 255 H 429 V 305 H 328 V 255 H 348 V 55 H 324 V 93 H 273 Z"/>
+  </g>
+</svg>

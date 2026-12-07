@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="230" height="70" viewBox="0 0 230 70" role="img" aria-labelledby="title">
+  <title id="title">A Century of Legacy</title>
+  <g id="centenary-tagline" fill="#000000" font-family="Georgia, serif" text-anchor="middle">
+    <text id="tagline-lead" x="115" y="23" font-size="24" font-style="italic">A Century of</text>
+    <text id="tagline-legacy" x="115" y="62" font-size="41" font-weight="bold" letter-spacing="4">LEGACY</text>
+  </g>
+</svg>

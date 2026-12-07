@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="546" height="64" viewBox="0 0 546 64" role="img" aria-labelledby="title description">
+  <title id="title">(ISM) DHANBAD</title>
+  <desc id="description">Varsity-inspired block-serif lettering for the upper back of the jacket.</desc>
+  <g id="ism-dhanbad" fill="#000000" fill-rule="evenodd">
+    <path d="M17 0 H10 L2 10 V54 L10 64 H17 L10 53 V11 Z"/>
+    <path transform="translate(22 0)" d="M1 0 H23 V9 H17 V55 H23 V64 H1 V55 H7 V9 H1 Z"/>
+    <path transform="translate(50 0)" d="M9 0 H34 L41 7 V19 H31 V11 H11 V25 L35 29 L41 35 V57 L34 64 H8 L1 57 V45 H11 V53 H31 V39 L7 35 L1 29 V7 Z"/>
+    <path transform="translate(96 0)" d="M1 0 H16 L27 25 L38 0 H53 V9 H48 V55 H53 V64 H33 V55 H38 V23 L27 45 L16 23 V55 H21 V64 H1 V55 H6 V9 H1 Z"/>
+    <path transform="translate(154 0)" d="M1 0 H8 L16 10 V54 L8 64 H1 L8 53 V11 Z"/>
+    <path transform="translate(196 0)" d="M1 0 H32 L44 12 V52 L32 64 H1 V55 H6 V9 H1 Z M16 10 V54 H28 L34 48 V16 L28 10 Z"/>
+    <path transform="translate(245 0)" d="M1 0 H21 V9 H16 V26 H32 V9 H27 V0 H47 V9 H42 V55 H47 V64 H27 V55 H32 V36 H16 V55 H21 V64 H1 V55 H6 V9 H1 Z"/>
+    <path transform="translate(297 0)" d="M16 0 H32 L44 55 H48 V64 H29 V55 H34 L32 45 H16 L14 55 H19 V64 H0 V55 H4 Z M18 35 H30 L25 11 H23 Z"/>
+    <path transform="translate(349 0)" d="M1 0 H16 L32 38 V9 H27 V0 H47 V9 H42 V64 H32 L16 25 V55 H21 V64 H1 V55 H6 V9 H1 Z"/>
+    <path transform="translate(401 0)" d="M1 0 H33 L42 9 V24 L36 31 L43 38 V55 L34 64 H1 V55 H6 V9 H1 Z M16 10 V26 H28 L32 22 V14 L28 10 Z M16 36 V54 H29 L33 50 V40 L29 36 Z"/>
+    <path transform="translate(449 0)" d="M16 0 H32 L44 55 H48 V64 H29 V55 H34 L32 45 H16 L14 55 H19 V64 H0 V55 H4 Z M18 35 H30 L25 11 H23 Z"/>
+    <path transform="translate(501 0)" d="M1 0 H32 L44 12 V52 L32 64 H1 V55 H6 V9 H1 Z M16 10 V54 H28 L34 48 V16 L28 10 Z"/>
+  </g>
+</svg>
