@@ -2,6 +2,12 @@
 
 This independent, noncommercial, community project serves as a repository of editable vector artwork and design concepts related to IIT (ISM) Dhanbad. These maybe used for designing merchandise (e.g. for fests, reunions, etc.), websites, brochures, etc. See [terms of use](#terms-of-use) before using the artworks.
 
+## Design concept previews
+
+| Navy varsity jacket | Off-white cap | Wine-red mug |
+| --- | --- | --- |
+| ![Front and back of the navy centenary varsity jacket](merchandise/jackets/centenary-varsity/navyblue_white-gold/export/preview-photorealistic.png) | ![Off-white cap with the centenary seal centred on the front](merchandise/caps/centenary-celebrations/off-white_crimson-navy-gold/export/preview-photorealistic.png) | ![Two views of the wine-red mug showing the crest and lettering wrapping around the body](merchandise/mugs/crest-and-varsity-wordmark/wine-red_ivory-gold/export/preview-photorealistic.png) |
+
 ## Quickest start - Using AI Agents!
 
 1. Clone the repository and open its root folder in your AI agent, such as Codex or Claude.
