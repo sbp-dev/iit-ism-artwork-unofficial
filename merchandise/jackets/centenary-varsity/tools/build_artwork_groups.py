@@ -13,7 +13,7 @@ ET.register_namespace("xlink", "http://www.w3.org/1999/xlink")
 DESIGN = Path(__file__).absolute().parent.parent
 PROJECT = DESIGN.parents[2]
 WORKING = PROJECT / "tmp" / "centenary-varsity"
-ELEMENTS = PROJECT / "artwork"
+ELEMENTS = PROJECT / "artwork" / "elements"
 VARIANTS = {
     "black": "black_white-gold",
     "navy": "navyblue_white-gold",

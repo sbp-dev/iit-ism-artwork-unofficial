@@ -16,7 +16,7 @@
 
 ## Worked example
 
-For the navy cap in the [quick start](README.md), use `merchandise/caps/crest-and-wordmark/navyblue_white-gold/`. Copy [artwork/front-chest.svg](artwork/front-chest.svg), colour the `institute-crest` element gold and `institute-name` white, and preserve their spacing and proportions. Use `#17233D` for the navy cap, `#C6A052` for gold, and `#FFFFFF` for white unless the requester specifies different colours. Centre the full crest-and-wordmark arrangement on the cap's front in the mockup.
+For the navy cap in the [quick start](README.md), use `merchandise/caps/crest-and-wordmark/navyblue_white-gold/`. Copy the [crest and wordmark SVG](artwork/elements/front-chest.svg), colour the `institute-crest` element gold and `institute-name` white, and preserve their spacing and proportions. Use `#17233D` for the navy cap, `#C6A052` for gold, and `#FFFFFF` for white unless the requester specifies different colours. Centre the full crest-and-wordmark arrangement on the cap's front in the mockup.
 
 ```text
 merchandise/caps/crest-and-wordmark/navyblue_white-gold/
@@ -31,5 +31,11 @@ merchandise/caps/crest-and-wordmark/navyblue_white-gold/
 
 ## Shared artwork and permissions
 
-- Keep one SVG and a matching transparent PNG in `artwork/` for each reusable geometry or arrangement. Use black for single-colour artwork and preserve meaningful source colours or contrast. Updates to shared artwork reach a variant when its editable master is deliberately revised.
+- Keep reusable pieces and combinations as SVG and transparent PNG pairs in `artwork/elements/`. Use black for single-colour artwork and preserve meaningful source colours or contrast. Updates to shared artwork reach a variant when its editable master is deliberately revised.
+- Save finalized community concept artwork and its matching transparent 300 DPI PNG in `artwork/concepts/`.
+- When adding an SVG/PNG pair, add a row to the [elements gallery](artwork/elements/README.md) or the [concepts gallery](artwork/concepts/README.md) in the same change. Use a descriptive title, link to the SVG and its matching PNG, and follow the gallery’s existing table format. Use the same-stem PNG for the main preview. Alternate reference PNGs such as `*_approved.png` can be noted alongside the pair.
+- When renaming, moving, or removing a pair, update the affected gallery rows and any links to the files. Preserve applicable credits and permission notes, and check that the gallery links resolve before finishing.
+- Include `@iit_ism` by default unless a design specifies otherwise. Give the handle its own named SVG group so contributors can move, hide, or remove it independently.
+- Use named SVG groups for the illustration, lettering, and banners. Keep banner shapes separate from their lettering. Use editable text where practical and keep custom outlined lettering in its own named group.
+- Keep institute names, official crests, and official wordmarks in named SVG groups that can each be hidden or removed without editing the illustration.
 - Check [institute-mark permissions](artwork/README.md#institute-marks) and applicable third-party terms. If a local design uses an existing institute mark with unconfirmed permissions, record that status in the variant README for anyone who later publishes, prints, or sells it. Keep public credits and permission notices alongside the affected files or in the design README. Keep historical notes and original local references in ignored `archive/`.

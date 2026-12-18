@@ -2,7 +2,7 @@
 
 [Editable artwork](export/front.svg) · [Transparent PNG](export/front.png) · [Two-view placement proof](export/preview.png) · [Two-view studio mockup](export/preview-photorealistic.png)
 
-The [institute crest](../../../../artwork/institute-crest.svg) sits to the left of the original [upper-back arrangement](../../../../artwork/upper-back.svg). The IIT letters use the antique-gold outline from the [varsity jacket artwork](../../../jackets/centenary-varsity/navyblue_white-gold/working/upper-back.svg). The year lettering is cut out of the gold panel so the wine-red mug shows through.
+The [institute crest](../../../../artwork/elements/institute-crest.svg) sits to the left of the original [upper-back arrangement](../../../../artwork/elements/upper-back.svg). The IIT letters use the antique-gold outline from the [varsity jacket artwork](../../../jackets/centenary-varsity/navyblue_white-gold/working/upper-back.svg). The year lettering is cut out of the gold panel so the wine-red mug shows through.
 
 | Detail | Specification |
 | --- | --- |

@@ -1,25 +1,57 @@
 # IIT (ISM) Dhanbad artwork repository
 
-This independent, noncommercial, community project serves as a repository of editable vector artwork and design concepts related to IIT (ISM) Dhanbad. These maybe used for designing merchandise (e.g. for fests, reunions, etc.), websites, brochures, etc. See [terms of use](#terms-of-use) before using the artworks.
+This independent, noncommercial community project shares editable vector artwork and design concepts related to IIT (ISM) Dhanbad. Use the artwork for projects such as fest and reunion merchandise, websites, and brochures. See the [terms of use](#terms-of-use) before reusing it.
 
-## Design concept previews
+## Start here
 
-| Navy varsity jacket | Off-white cap | Wine-red mug |
+- Browse crests, wordmarks, lettering, and other reusable pieces in [`artwork/elements/`](artwork/elements/).
+- Explore standalone artwork for merchandise, posters, and other projects in [`artwork/concepts/`](artwork/concepts/).
+- Browse product-specific designs, or mix and match elements and concepts to make your own, in [`merchandise/`](merchandise/).
+
+You can contribute to any of these three areas.
+
+## Preview gallery
+
+### Selected artwork elements
+
+| [Centenary badge](artwork/elements/centenary-badge.svg) | [Varsity lettering and founding year](artwork/elements/upper-back.svg) | [Institute wordmark](artwork/elements/institute-name.svg) |
+| --- | --- | --- |
+| <img src="artwork/elements/centenary-badge.png" alt="Centenary badge with laurels and date arcs" width="180"> | <img src="artwork/elements/upper-back.png" alt="Varsity IIT lettering and founding-year panel" width="240"> | <img src="artwork/elements/institute-name.png" alt="IIT (ISM) Dhanbad institute wordmark" width="200"> |
+
+Browse the full [elements gallery](artwork/elements/README.md).
+
+### Selected artwork concepts
+
+| [IIT ISM Sky Window](artwork/concepts/main_gate_sky_window.svg) | [Royal Mining](artwork/concepts/dept_royal_mining_badge.svg) | [Bucket Engineering](artwork/concepts/hostel_bucket_engineering.svg) | [RD pe Milo](artwork/concepts/rd_pe_milo.svg) |
+| --- | --- | --- | --- |
+| <img src="artwork/concepts/main_gate_sky_window.png" alt="IIT ISM Sky Window artwork" width="170"> | <img src="artwork/concepts/dept_royal_mining_badge.png" alt="Royal Mining department badge" width="170"> | <img src="artwork/concepts/hostel_bucket_engineering_approved.png" alt="Approved Bucket Engineering concept" width="170"> | <img src="artwork/concepts/rd_pe_milo.png" alt="RD pe Milo artwork" width="170"> |
+
+| [Computer Science Swag](artwork/concepts/dept_computer_swag.svg) | [Forever Diamond Heritage Badge](artwork/concepts/hostel_forever_diamond_heritage_badge.svg) | [The Hostel Gauntlet](artwork/concepts/hostel_gauntlet_comic.svg) |
+| --- | --- | --- |
+| <img src="artwork/concepts/dept_computer_swag.png" alt="Computer Science Swag artwork" width="210"> | <img src="artwork/concepts/hostel_forever_diamond_heritage_badge_approved.png" alt="Approved Forever Diamond Heritage Badge" width="180"> | <img src="artwork/concepts/hostel_gauntlet_comic_approved.png" alt="Approved Hostel Gauntlet comic artwork" width="180"> |
+
+Browse the full [concepts gallery](artwork/concepts/README.md).
+
+### Selected merchandise
+
+| [Navy varsity jacket](merchandise/jackets/centenary-varsity/navyblue_white-gold/README.md) | [Off-white cap](merchandise/caps/centenary-celebrations/off-white_crimson-navy-gold/README.md) | [Wine-red mug](merchandise/mugs/crest-and-varsity-wordmark/wine-red_ivory-gold/README.md) |
 | --- | --- | --- |
 | ![Front and back of the navy centenary varsity jacket](merchandise/jackets/centenary-varsity/navyblue_white-gold/export/preview-photorealistic.png) | ![Off-white cap with the centenary seal centred on the front](merchandise/caps/centenary-celebrations/off-white_crimson-navy-gold/export/preview-photorealistic.png) | ![Two views of the wine-red mug showing the crest and lettering wrapping around the body](merchandise/mugs/crest-and-varsity-wordmark/wine-red_ivory-gold/export/preview-photorealistic.png) |
 
-## Quickest start - Using AI Agents!
+Browse [caps](merchandise/caps/), [jackets](merchandise/jackets/), [mugs](merchandise/mugs/), and [T-shirts](merchandise/t-shirts/).
+
+# Quickest start - Using AI Agents!
 
 1. Clone the repository and open its root folder in your AI agent, such as Codex or Claude.
 2. Ask the agent to read [AGENTS.md](AGENTS.md), then describe the product, artwork, colours, and placement you want. Include dimensions or a decoration method if you already know them.
 
-> Create a navy-blue cap design using the [crest and wordmark SVG](artwork/front-chest.svg). Centre the artwork on the front of the cap, with the crest in gold and the wordmark in white.
+> Create a navy-blue cap design using the [crest and wordmark SVG](artwork/elements/front-chest.svg). Centre the artwork on the front of the cap, with the crest in gold and the wordmark in white.
 
 The agent should create `merchandise/caps/crest-and-wordmark/navyblue_white-gold/` with a short variant README, the mockup source in `working/`, and the editable front SVG, transparent PNG, and cap preview in `export/`. Any assumed artwork dimensions should be marked provisional.
 
-## Quickstart
+# Quickstart - Using Inkscape
 
-Open a jacket's front or back in Inkscape, or browse the [artwork gallery](artwork/README.md) for SVG pieces to mix and match.
+Open a jacket's front or back in Inkscape, or browse the [artwork gallery](artwork/README.md) for reusable elements and standalone concepts.
 
 | Jacket | Editable in Inkscape | Preview and specifications |
 | --- | --- | --- |
@@ -35,7 +67,9 @@ Open a jacket's front or back in Inkscape, or browse the [artwork gallery](artwo
 
 ## Contribute a new design
 
-Clone this repository and create a folder at `merchandise/<product>/<design>/<colour_variant>/`.
+For reusable artwork, add an SVG and its matching PNG to [`artwork/elements/`](artwork/elements/) or [`artwork/concepts/`](artwork/concepts/) and update the corresponding gallery README.
+
+For a product design, clone this repository and create a folder at `merchandise/<product>/<design>/<colour_variant>/`.
 
 - `product` is the type of merchandise, such as `caps`, `t-shirts`, `mugs`, or `hoodies`.
 - `design` identifies the design or theme, such as `mining-department`, `class-of-2006-reunion`, or `centenary-varsity`.
@@ -49,6 +83,8 @@ Submitting original artwork or design files by pushing to this repository or ope
 
 ```text
 artwork/                                  Shared SVGs and browsing PNGs
+├── elements/                             Reusable pieces and combinations
+└── concepts/                             Standalone artwork compositions
 merchandise/<product>/<design>/<colour_variant>/
 ├── README.md                             Palette, dimensions, placement, decoration
 ├── working/                              Drafts, recolours, and comparisons
@@ -57,7 +93,7 @@ merchandise/<product>/<design>/<colour_variant>/
 archive/                                  Local history and source references (Git-ignored)
 ```
 
-- **Browse, reuse, contribute.** `artwork/` groups reusable pieces in one place so people can browse the PNGs and pick the SVGs they need. If a draft adds a reusable shape or arrangement, such as a redrawn crest, copy it here as an SVG with a matching PNG. Default to black on transparent for one-colour artwork and preserve meaningful source colours or contrast. Recolours, resized copies, and finished panels stay with their colour variant.
+- **Browse, reuse, contribute.** Save reusable pieces and combinations as SVG and PNG pairs in `artwork/elements/`. Default to black on transparent for one-colour artwork and preserve meaningful source colours or contrast. Save standalone compositions and their matching PNGs in `artwork/concepts/`. Keep product-specific recolours, resized copies, and finished panels with their colour variant.
 - **Keep experiments with the design.** Use `working/` to try layouts and colours. Record a smaller print size in the variant's README.
 - **Keep the finished design easy to find.** Embed copies of the pieces you use so each panel SVG is self-contained. Treat the SVGs in `export/` as the editable masters and refresh the print PNGs and garment preview after changes.
 

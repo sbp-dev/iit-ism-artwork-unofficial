@@ -2,7 +2,7 @@
 
 [Editable front artwork](export/front.svg) · [Transparent front PNG](export/front.png) · [Placement proof](export/preview.png) · [Studio mockup](export/preview-photorealistic.png)
 
-The [celebrations seal](../../../../artwork/celebrations3.svg) is centred horizontally and vertically on the cap’s front panel, above the bill.
+The [celebrations seal](../../../../artwork/elements/celebrations3.svg) is centred horizontally and vertically on the cap’s front panel, above the bill.
 
 | Detail | Specification |
 | --- | --- |
