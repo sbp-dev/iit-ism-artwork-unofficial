@@ -38,6 +38,10 @@ Browse the full [concepts gallery](artwork/concepts/README.md).
 | --- | --- | --- |
 | ![Front and back of the navy centenary varsity jacket](merchandise/jackets/centenary-varsity/navyblue_white-gold/export/preview-photorealistic.png) | ![Off-white cap with the centenary seal centred on the front](merchandise/caps/centenary-celebrations/off-white_crimson-navy-gold/export/preview-photorealistic.png) | ![Two views of the wine-red mug showing the crest and lettering wrapping around the body](merchandise/mugs/crest-and-varsity-wordmark/wine-red_ivory-gold/export/preview-photorealistic.png) |
 
+| [Forever Ruby women’s top](merchandise/t-shirts/forever-ruby/baby-pink_ruby-green-cream/README.md) | [Sky Window T-shirt](merchandise/t-shirts/sky-window/black_white-blue-multicolour/README.md) | [Royal Mining T-shirt](merchandise/t-shirts/royal-mining/charcoal_ivory-terracotta-gold/README.md) |
+| --- | --- | --- |
+| ![Baby-pink top with the Forever Ruby Heritage Badge centred on the front](merchandise/t-shirts/forever-ruby/baby-pink_ruby-green-cream/export/preview-photorealistic.png) | ![Black Sky Window T-shirt with a blue and white left-chest wordmark and a large campus gate illustration on the back](merchandise/t-shirts/sky-window/black_white-blue-multicolour/export/preview-photorealistic.png) | ![Charcoal T-shirt with the Royal Mining department badge centred on the front](merchandise/t-shirts/royal-mining/charcoal_ivory-terracotta-gold/export/preview-photorealistic.png) |
+
 Browse [caps](merchandise/caps/), [jackets](merchandise/jackets/), [mugs](merchandise/mugs/), and [T-shirts](merchandise/t-shirts/).
 
 # Quickest start - Using AI Agents!
