@@ -65,7 +65,7 @@ Open a jacket's front or back in Inkscape, or browse the [artwork gallery](artwo
 3. When the layout is ready, save the editable panels in `export/`. From those SVGs, export transparent PNGs using **File → Export → Page** at **300 DPI or higher at the documented print size**. The [jacket tools](merchandise/jackets/centenary-varsity/tools/README.md) refresh the garment preview for the existing black and navy varsity jackets using their saved export SVGs. For a new colour variant or product, make your own preview.
 4. Check artwork dimensions and placement against the garment. Put vendor-specific instructions, illustrations, and any special files under `export/vendor_specific/<vendor>/`. If the vendor requests outlined lettering, convert live text to paths in a separate vendor copy.
 
-## Contribute a new design
+# Contribute a new design
 
 For reusable artwork, add an SVG and its matching PNG to [`artwork/elements/`](artwork/elements/) or [`artwork/concepts/`](artwork/concepts/) and update the corresponding gallery README.
 
@@ -79,7 +79,7 @@ For example, a black reunion hoodie with white lettering could go in `merchandis
 
 Submitting original artwork or design files by pushing to this repository or opening a pull request means you agree to share them under the [project licence (CC BY 4.0)](LICENSE). Your submission is enough. If your work includes institute marks or other third-party material, credit the source and include the applicable terms or permissions in your submission. Keep any public-facing notices alongside the affected artwork or in its design README.
 
-## Directory structure
+# Directory structure
 
 ```text
 artwork/                                  Shared SVGs and browsing PNGs
@@ -97,7 +97,7 @@ archive/                                  Local history and source references (G
 - **Keep experiments with the design.** Use `working/` to try layouts and colours. Record a smaller print size in the variant's README.
 - **Keep the finished design easy to find.** Embed copies of the pieces you use so each panel SVG is self-contained. Treat the SVGs in `export/` as the editable masters and refresh the print PNGs and garment preview after changes.
 
-## Terms of Use
+# Terms of Use
 
 See the [project licence](LICENSE) for the full terms.
 
