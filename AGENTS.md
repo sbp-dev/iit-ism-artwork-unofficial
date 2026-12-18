@@ -7,6 +7,7 @@
 3. Save the current editable SVG in `export/`. Name it for the surface, such as `front.svg` for a cap with artwork only on the front. Keep the artwork page transparent and in millimetres. If sizing is unspecified, use a reasonable provisional size, such as the reused SVG's dimensions, and record it as an assumption.
 4. Render a matching transparent PNG from each export SVG at 300 DPI or higher. Save a product preview as `export/preview.png` that shows the base colour and artwork placement. Keep the product silhouette in the preview. Use the [jacket tools](merchandise/jackets/centenary-varsity/tools/README.md) for the existing black and navy varsity jackets. They write working files to ignored `tmp/`. For other products or variants, make a separate mockup. Add `export/vendor_specific/<vendor>/` when there are vendor-specific files or instructions.
 5. In the variant README, link to the source SVG, editable panel, PNG, and preview. Record the palette, dimensions, and placement, plus the decoration method and vendor requirements if known. Verify that the PNG matches the SVG, the preview shows the requested layout, and the links resolve. Keep provisional exports labelled as such in the README.
+6. After saving and verifying the main files, ask the requester whether they want to keep any intermediate files, such as drafts, comparison images, or earlier proofs, in the variant's `working/` directory. If they have already asked to keep specific files, save those without asking again.
 
 ## Photorealistic previews
 
