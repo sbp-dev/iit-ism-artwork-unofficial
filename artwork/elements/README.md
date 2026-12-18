@@ -17,6 +17,7 @@ The original logo images, garment reference images, and design notes are kept in
 | [Fuller laurels](laurels-compact-badge.svg) · [CC BY 4.0](../README.md#licence-and-attribution) | ![Fuller laurels](laurels-compact-badge.png) |
 | [Crest and wordmark](front-chest.svg) | ![Crest and wordmark](front-chest.png) |
 | [Varsity lettering and founding year](upper-back.svg) | ![Varsity lettering and founding year](upper-back.png) |
+| [Stacked varsity IIT and ISM Dhanbad](stacked-varsity-iit-ism-dhanbad.svg) | ![Varsity IIT above a rule and an ISM Dhanbad cutout nameplate](stacked-varsity-iit-ism-dhanbad.png) |
 | [Compact centenary date arc](centenary-1926-arc-compact-badge.svg) | ![Compact centenary date arc](centenary-1926-arc-compact-badge.png) |
 | [Compact celebrations date arc](celebrations-2026-arc-compact-badge.svg) | ![Compact celebrations date arc](celebrations-2026-arc-compact-badge.png) |
 | [Centenary badge](centenary-badge.svg) | ![Centenary badge](centenary-badge.png) |

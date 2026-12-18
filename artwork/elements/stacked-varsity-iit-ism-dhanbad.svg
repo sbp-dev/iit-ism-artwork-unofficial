@@ -1,0 +1,30 @@
+<svg aria-labelledby="title description" height="91.82mm" role="img" viewBox="0 0 489 449" width="100mm" xmlns="http://www.w3.org/2000/svg">
+  <title id="title">Stacked varsity IIT and ISM Dhanbad</title>
+  <desc id="description">Large varsity IIT above a horizontal rule and a black plate with ISM DHANBAD cut out.</desc>
+  <defs>
+    <mask height="97" id="plate-lettering-cutout" maskUnits="userSpaceOnUse" width="489" x="0" y="352">
+      <rect fill="#fff" height="97" width="489" y="352"/>
+      <g fill="#000000" fill-rule="evenodd" id="ism-dhanbad" stroke="#000000" stroke-linejoin="round" stroke-width="2.3" transform="translate(-11 366.9) scale(.875 1.05)">
+        <path d="M1 0 H23 V9 H17 V55 H23 V64 H1 V55 H7 V9 H1 Z" transform="translate(22 0)"/>
+        <path d="M9 0 H34 L41 7 V19 H31 V11 H11 V25 L35 29 L41 35 V57 L34 64 H8 L1 57 V45 H11 V53 H31 V39 L7 35 L1 29 V7 Z" transform="translate(54 0)"/>
+        <path d="M1 0 H16 L27 25 L38 0 H53 V9 H48 V55 H53 V64 H33 V55 H38 V23 L27 45 L16 23 V55 H21 V64 H1 V55 H6 V9 H1 Z" transform="translate(104 0)"/>
+        <path d="M1 0 H32 L44 12 V52 L32 64 H1 V55 H6 V9 H1 Z M16 10 V54 H28 L34 48 V16 L28 10 Z" transform="translate(188 0)"/>
+        <path d="M1 0 H21 V9 H16 V26 H32 V9 H27 V0 H47 V9 H42 V55 H47 V64 H27 V55 H32 V36 H16 V55 H21 V64 H1 V55 H6 V9 H1 Z" transform="translate(241 0)"/>
+        <path d="M16 0 H32 L44 55 H48 V64 H29 V55 H34 L32 45 H16 L14 55 H19 V64 H0 V55 H4 Z M18 35 H30 L25 11 H23 Z" transform="translate(297 0)"/>
+        <path d="M1 0 H16 L32 38 V9 H27 V0 H47 V9 H42 V64 H32 L16 25 V55 H21 V64 H1 V55 H6 V9 H1 Z" transform="translate(353 0)"/>
+        <path d="M1 0 H33 L42 9 V24 L36 31 L43 38 V55 L34 64 H1 V55 H6 V9 H1 Z M16 10 V26 H28 L32 22 V14 L28 10 Z M16 36 V54 H29 L33 50 V40 L29 36 Z" transform="translate(409 0)"/>
+        <path d="M16 0 H32 L44 55 H48 V64 H29 V55 H34 L32 45 H16 L14 55 H19 V64 H0 V55 H4 Z M18 35 H30 L25 11 H23 Z" transform="translate(461 0)"/>
+        <path d="M1 0 H32 L44 12 V52 L32 64 H1 V55 H6 V9 H1 Z M16 10 V54 H28 L34 48 V16 L28 10 Z" transform="translate(517 0)"/>
+      </g>
+    </mask>
+  </defs>
+  <g fill="#000000" id="varsity-iit" stroke="#000000" stroke-linejoin="miter" stroke-width="10">
+    <path d="M 5,5 H 105 V 55 H 85 V 255 H 105 V 305 H 5 V 255 H 25 V 55 H 5 Z" id="first-i"/>
+    <path d="M 139,5 H 239 V 55 H 219 V 255 H 239 V 305 H 139 V 255 H 159 V 55 H 139 Z" id="second-i"/>
+    <path d="M 273,5 H 484 V 93 H 433 V 55 H 409 V 255 H 429 V 305 H 328 V 255 H 348 V 55 H 324 V 93 H 273 Z" id="t"/>
+  </g>
+  <rect height="6" id="horizontal-rule" width="489" y="328"/>
+  <g id="nameplate">
+    <rect height="97" mask="url(#plate-lettering-cutout)" width="489" y="352"/>
+  </g>
+</svg>
